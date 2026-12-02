@@ -1,8 +1,8 @@
 ## Hi I'm Hade.
 
-**Be careful** when using repos on Github or from blogs :)
+**Be careful** when using repos on Github/Codeberg/... or from blogs :)
 
-Especially if you are interested in game automation (but any code generally?). 
+Especially if you are interested in game automation (but **any code** generally?). 
 
 [GitHub Rendering Issues Used By Hackers](https://github.com/community/community/discussions/151605) 
 
@@ -16,12 +16,13 @@ I maintain a handful of other tools I made for my own use. But it's 99% public. 
 
 What programming feels like. ^^ 
 
-Can you guess my favorite lang:
+Can you guess my favorite language:
 
 I'll give you a hint: Oysters, Clams and Cockles. (Not it's not C, altho that comes close).
 
 Example why **shell is too strong:**
-```
+
+```shell
 npm uninstall $(npx depcheck --oneline) && git add . && git commit -m "cleanup" 
 added 1 package, removed 368 packages, and audited 357 packages in 3s
 2 files changed, 1274 insertions(+), 6973 deletions(-)
